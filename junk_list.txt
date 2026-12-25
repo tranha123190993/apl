@@ -1,12 +1,9 @@
 version: 1
-# Danh sách đồ rác của APL. Sửa xong nhớ đổi số version ở dòng đầu, máy khác mới tải về.
 # Mỗi dòng một món:
 #   7683 Scroll of Fire Ball    mã món, phần chữ phía sau chỉ để dễ đọc
 #   Short Sword                 đúng tên món (không phân biệt hoa thường)
 #   Lucky *                     mọi món có tên bắt đầu bằng "Lucky "
 #   !6157 Orb of Impale         dấu ! ở đầu: không bao giờ bán món này
-# Dòng bắt đầu bằng # là ghi chú.
-#
 # Không cần ghi trang bị thường +0..+2 và +3 ít option: APL tự bán sẵn.
 # Ghi trang bị vào đây thì bán cả bản +3 nhiều option. Bản +4 trở lên, excellent và ancient luôn được giữ.
 # Ngọc, tên/bolt, nhẫn sự kiện, đồ đang mặc, đồ trong danh sách mua/kho/sách cần học luôn được giữ, dù có ghi ở đây.
