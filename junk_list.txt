@@ -20,7 +20,7 @@ version: 1
 6161 Orb of Penetration
 6162 Orb of Ice Arrow
 6163 Orb of Death Stab
-
+Healing Orb
 # Scroll kỹ năng
 7680 Scroll of Poison
 7681 Scroll of Meteorite
