@@ -1,4 +1,4 @@
-version: 1
+version: 2
 # Mỗi dòng một món:
 #   7683 Scroll of Fire Ball    mã món, phần chữ phía sau chỉ để dễ đọc
 #   Short Sword                 đúng tên món (không phân biệt hoa thường)
