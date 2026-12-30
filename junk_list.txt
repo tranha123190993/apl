@@ -1,4 +1,4 @@
-version: 2
+version: 3
 # Mỗi dòng một món:
 #   7683 Scroll of Fire Ball    mã món, phần chữ phía sau chỉ để dễ đọc
 #   Short Sword                 đúng tên món (không phân biệt hoa thường)
@@ -43,3 +43,5 @@ version: 2
 7698 Scroll of Nova
 7708 Scroll of Wizardry Enhance
 7709 Scroll of Gigantic Storm
+# Item
+6658 Horn of Uniria
